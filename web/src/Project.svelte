@@ -43,7 +43,7 @@
   <section class="hero" aria-labelledby="project-title">
     <div class="hero-copy">
       <h1 id="project-title">modus</h1>
-      <p class="hero-subtitle">A research lab for Max-Cut.</p>
+      <p class="hero-subtitle">A research lab for Max-Cut using Qiskit</p>
       <p>Compare classical solvers, Qiskit simulations, and IBM Quantum hardware on the same graph.</p>
       <div class="hero-actions">
         <a class="primary-link" href="/">Open Max-Cut Lab</a>

@@ -184,7 +184,7 @@
 <main>
   <div class="intro">
     <div>
-      <h1>Max-Cut Lab</h1>
+      <h1>5 way Quantum Solution</h1>
       <p>Split the graph into two groups. Make as many edges cross the divide as possible.</p>
     </div>
     <div class="run-state" role="status"><span class:live={running}></span>{message}</div>

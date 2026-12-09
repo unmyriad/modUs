@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Showcase build
+/web/node_modules/
+/web/dist/

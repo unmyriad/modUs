@@ -1,5 +1,6 @@
 import json
 
+
 def pretty_print(graph, indent=2):
     """Provides a readable JSON output
 

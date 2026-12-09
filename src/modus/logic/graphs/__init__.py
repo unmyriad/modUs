@@ -10,6 +10,6 @@ __all__ = [
     "generate_max_cut",
     "solve_brute_force",
     "solve_cpu",
+    "solve_gpu",
     "solve_simulated_annealing",
-    "solve_gpu"
 ]

@@ -75,10 +75,12 @@ with an eight-node CPU and Qiskit CPU comparison, then lets you change the
 graph and methods. Use the slider or enter an exact node count. The classical
 methods support up to 100 nodes, and the QAOA methods support up to 18.
 Select a finished method in the table to inspect its partition. The browser
-can export JSON results and YAML settings.
+can export JSON results and YAML settings. Drag the 3D graph or focus it
+and use the arrow keys to rotate it.
 
 Open `http://127.0.0.1:8000/about/` for the animated Max-Cut and QAOA
-walkthrough, library guide, and local setup commands.
+walkthrough, library guide, and local setup commands. The Bloch sphere
+shows how gates change an isolated qubit and its measurement probabilities.
 
 ### Qiskit scaling study
 

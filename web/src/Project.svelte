@@ -1,5 +1,6 @@
 <script>
   import SiteHeader from './SiteHeader.svelte';
+  import BlochSphere from './BlochSphere.svelte';
   import PartitionIllustration from './PartitionIllustration.svelte';
   import QubitIllustration from './QubitIllustration.svelte';
 
@@ -75,6 +76,15 @@
       <p>Fit the gate angles locally, then sample with Qiskit Aer or submit the fitted circuit to an IBM Quantum processor.</p>
     </div>
     <QubitIllustration />
+  </section>
+
+  <section class="story" id="bloch" aria-labelledby="bloch-title">
+    <div class="story-copy">
+      <h2 id="bloch-title">Explore a single qubit</h2>
+      <p>Prepare |0⟩ and apply H. The Bloch vector moves from the Z pole to +X, and measuring in the Z basis gives 0 and 1 with equal probability.</p>
+      <p>From |+⟩, try Z. The vector moves from +X to −X while those probabilities stay at 50%. The direction shows the change in phase.</p>
+    </div>
+    <BlochSphere />
   </section>
 
   <section class="study-panel" aria-labelledby="research-title">

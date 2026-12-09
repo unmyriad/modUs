@@ -193,9 +193,14 @@ a candidate assignment and the circuit panel shows the fitted expectation.
 The final table shows the best sampled cut and sampled mean. Select a completed
 method to display its returned partition.
 
+Drag the 3D graph or use the arrow keys with the graph focused to rotate
+it. Use **Reset view** to restore the initial camera position.
+
 The **Project** link opens ``http://127.0.0.1:8000/about/`` with an animated
 graph partition and QAOA circuit, a guide to the libraries, and local setup
-commands.
+commands. The interactive Bloch sphere lets you prepare an example
+single-qubit state, apply gates, and inspect the resulting vector and
+computational-basis measurement probabilities.
 
 For frontend development, keep FastAPI on port 8000 and run
 ``npm --prefix web run dev``. Vite proxies API requests to FastAPI.
